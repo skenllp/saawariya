@@ -4,18 +4,20 @@
 /* THEME VARIABLES                                      */
 /* ==================================================== */
 :root {
-    --primary-deep: #FAF6ED;
-    --primary-medium: #F3EAD8;
-    --primary-light: #EAE0C8;
+    --primary-deep: #F2E8D5;
+    --primary-medium: #EADBC2;
+    --primary-light: #E2CEAE;
     --accent-gold: #C59B27;
     --accent-gold-light: #E5C56B;
     --accent-gold-dark: #8C6715;
-    --bg-light: #FAF6ED;
-    --bg-card: #FFFFFF;
+    --bg-light: #F2E8D5;
+    --bg-card: #FAF6EE;
     --text-dark: #2C2214;
     --text-muted: #6B5B45;
     --gold-gradient: linear-gradient(135deg, #E5C56B 0%, #C59B27 50%, #9E7818 100%);
-    --ivory-gradient: linear-gradient(135deg, #FFFFFF 0%, #F4ECDC 100%);
+    --ivory-gradient: linear-gradient(135deg, #FAF6EE 0%, #EDE0CA 100%);
+    --card-texture: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M30 0l30 30-30 30L0 30z' fill='%23C59B27' fill-opacity='0.06' fill-rule='evenodd'/%3E%3C/svg%3E");
+    --card-bg: var(--card-texture) repeat, var(--ivory-gradient) no-repeat;
     --font-heading: 'Cinzel', serif;
     --font-display: 'Cormorant Garamond', serif;
     --font-body: 'Montserrat', sans-serif;
@@ -226,7 +228,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     content: '';
     position: absolute;
     inset: 0;
-    background: linear-gradient(180deg, rgba(28, 20, 10, 0.62) 0%, rgba(28, 20, 10, 0.48) 45%, rgba(250, 246, 237, 0.9) 88%, #FAF6ED 100%);
+    background: linear-gradient(180deg, rgba(28, 20, 10, 0.62) 0%, rgba(28, 20, 10, 0.48) 45%, rgba(242, 232, 213, 0.9) 88%, #F2E8D5 100%);
 }
 
 .hero-bg::before {
@@ -269,7 +271,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     font-weight: 700;
     line-height: 1.15;
     margin-bottom: 6px;
-    color: #ffffff;
+    color: #FAF6EE;
     text-shadow: 0 4px 24px rgba(0,0,0,0.9);
 }
 
@@ -280,8 +282,8 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     line-height: 1.25;
     letter-spacing: 0;
     direction: rtl;
-    color: #ffffff;
-    -webkit-text-fill-color: #ffffff;
+    color: #FAF6EE;
+    -webkit-text-fill-color: #FAF6EE;
     text-shadow: 0 3px 20px rgba(0,0,0,0.95), 0 1px 4px rgba(0,0,0,0.9);
     filter: drop-shadow(0 4px 18px rgba(0,0,0,0.95));
     overflow-wrap: break-word;
@@ -320,7 +322,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     max-width: 640px;
     margin: 22px auto 10px;
     font-weight: 500;
-    color: #ffffff;
+    color: #FAF6EE;
     line-height: 1.8;
     text-shadow: 0 2px 14px rgba(0,0,0,0.95);
 }
@@ -342,7 +344,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     max-width: 680px;
     margin: 28px auto 0;
     padding: 20px;
-    background: rgba(250, 246, 237, 0.94);
+    background: var(--card-bg);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
     border-radius: var(--border-radius);
@@ -405,7 +407,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     left: 50%;
     transform: translateX(-50%);
     z-index: 20;
-    color: #ffffff;
+    color: #FAF6EE;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -425,7 +427,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
 }
 
 .scroll-cue:hover {
-    background: #FFFFFF;
+    background: #FAF6EE;
     border-color: var(--accent-gold);
     transform: translateX(-50%) translateY(-3px);
     box-shadow: 0 8px 25px rgba(84, 62, 24, 0.25), 0 0 22px rgba(197, 155, 39, 0.45);
@@ -473,7 +475,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
 .about { padding: 100px 0; background-color: var(--bg-light); position: relative; }
 
 .about-card {
-    background: var(--bg-card);
+    background: var(--card-bg);
     border-radius: var(--border-radius);
     box-shadow: var(--shadow-md);
     padding: 55px 45px;
@@ -526,7 +528,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
 }
 
 .owner-card {
-    background: rgba(250, 246, 237, 0.85);
+    background: var(--card-bg);
     border: 1px solid rgba(197, 155, 39, 0.3);
     border-radius: 10px;
     padding: 22px 16px;
@@ -626,7 +628,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
 
 /* Quote / Quran Verse container */
 .quote-container {
-    background: rgba(250, 246, 237, 0.85);
+    background: var(--card-bg);
     color: var(--text-dark);
     border-radius: var(--border-radius);
     padding: 38px 28px;
@@ -774,7 +776,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
 }
 
 .detail-card {
-    background: var(--bg-card);
+    background: var(--card-bg);
     padding: 44px 32px;
     border-radius: var(--border-radius);
     box-shadow: var(--shadow-sm);
@@ -796,7 +798,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     color: var(--accent-gold-dark);
     transition: var(--transition);
 }
-.detail-card:hover .detail-icon { background: var(--gold-gradient); color: #ffffff; }
+.detail-card:hover .detail-icon { background: var(--gold-gradient); color: #FAF6EE; }
 .detail-card svg { width: 26px; height: 26px; fill: currentColor; }
 
 .detail-title { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; color: var(--text-dark); }
@@ -892,7 +894,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     border-radius: 18px;
     overflow: hidden;
     aspect-ratio: 4/5;
-    background: rgba(255,255,255,0.55);
+    background: rgba(250, 246, 238, 0.7);
     backdrop-filter: blur(6px);
     -webkit-backdrop-filter: blur(6px);
     border: 1px solid rgba(184, 133, 52, 0.25);
@@ -915,7 +917,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     inset: auto 0 0 0;
     padding: 22px 18px 16px;
     background: linear-gradient(180deg, transparent, rgba(8, 26, 57, 0.85) 85%);
-    color: #fff;
+    color: #FAF6EE;
     transform: translateY(8px);
     opacity: 0.92;
     transition: var(--transition);
@@ -935,7 +937,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
 .contact-grid { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 10px; }
 
 .contact-card {
-    background: var(--bg-card);
+    background: var(--card-bg);
     border-radius: var(--border-radius);
     padding: 40px 42px;
     width: 100%;
@@ -954,7 +956,7 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     margin: 0 auto 18px;
     font-family: var(--font-heading);
     font-size: 1.5rem;
-    color: #ffffff;
+    color: #FAF6EE;
     font-weight: 700;
 }
 
@@ -975,9 +977,9 @@ h1, h2, h3, h4 { font-family: var(--font-heading); font-weight: 600; letter-spac
     text-decoration: none;
     transition: var(--transition);
 }
-.btn-call { background: var(--primary-deep); color: #fff; }
+.btn-call { background: var(--primary-deep); color: var(--text-dark); }
 .btn-call:hover { background: var(--primary-medium); transform: translateY(-2px); box-shadow: var(--shadow-md); }
-.btn-whatsapp { background: #25D366; color: #fff; }
+.btn-whatsapp { background: #25D366; color: #FAF6EE; }
 .btn-whatsapp:hover { background: #1ebc59; transform: translateY(-2px); box-shadow: var(--shadow-md); }
 .btn-call svg, .btn-whatsapp svg { width: 17px; height: 17px; fill: currentColor; }
 
@@ -1281,7 +1283,7 @@ PREVIOUS DOOR OPENING ANIMATION STYLES (COMMENTED OUT PER REQUEST)
     font-size: clamp(2rem, 8vw, 3.2rem);
     letter-spacing: 3px;
     margin: 0 0 16px;
-    color: #ffffff;
+    color: #FAF6EE;
     opacity: 0;
     animation: openingFadeUp 0.9s cubic-bezier(0.25, 0.8, 0.25, 1) 0.6s forwards;
 }
@@ -1331,7 +1333,7 @@ PREVIOUS DOOR OPENING ANIMATION STYLES (COMMENTED OUT PER REQUEST)
     text-align: center;
     padding: 38px 28px;
     border-radius: 20px;
-    background: rgba(255, 255, 255, 0.96);
+    background: var(--card-bg);
     border: 1px solid rgba(197, 155, 39, 0.45);
     box-shadow: 0 16px 42px rgba(84, 62, 24, 0.2);
     max-width: 380px;
@@ -1348,11 +1350,11 @@ PREVIOUS DOOR OPENING ANIMATION STYLES (COMMENTED OUT PER REQUEST)
 .intro-house-icon path, .intro-house-icon polygon { fill: var(--accent-gold-light); }
 
 .intro-house-logo {
-    width: 96px;
-    height: 96px;
+    width: 260px;
+    max-width: 100%;
+    height: auto;
     object-fit: contain;
-    margin: 0 auto 16px;
-    border-radius: 50%;
+    margin: 14px auto 22px;
     filter: drop-shadow(0 4px 14px rgba(197, 155, 39, 0.35));
 }
 
@@ -1370,7 +1372,7 @@ PREVIOUS DOOR OPENING ANIMATION STYLES (COMMENTED OUT PER REQUEST)
     font-size: 1.8rem;
     letter-spacing: 2px;
     color: var(--text-dark);
-    margin-bottom: 24px;
+    margin-bottom: 8px;
 }
 
 .btn-open-invitation {
